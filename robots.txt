@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdalhadymahmoud9-crypto.github.io/tuktuk-race/sitemap.xml
